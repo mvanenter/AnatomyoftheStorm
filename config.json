@@ -1,0 +1,20 @@
+﻿{
+  "sid": "2013306N07162",
+  "agency": "jtwc_wp",
+  "bounds": [100, 0, 170, 30],
+  "rain_start": "2013-11-05T00:00:00",
+  "rain_end_exclusive": "2013-11-11T00:00:00",
+  "rain_threshold_24h_mm": 100,
+  "ri_threshold_kt_24h": 30,
+  "exposure_wind_start": "2013-11-06T00:00:00",
+  "exposure_wind_end_exclusive": "2013-11-10T00:00:00",
+  "poster_era5_hour": "2013-11-07T18:00:00",
+  "arcgis_template": "C:/Program Files/ArcGIS/Pro/Resources/ArcToolBox/Services/routingservices/data/Blank.aprx",
+  "public_inputs": {
+    "Raw_Data/ibtracs.WP.list.v04r01.csv": "https://www.ncei.noaa.gov/data/international-best-track-archive-for-climate-stewardship-ibtracs/v04r01/access/csv/ibtracs.WP.list.v04r01.csv",
+    "Raw_Data/phl_ppp_2013.tif": "https://data.worldpop.org/GIS/Population/Global_2000_2020/2013/PHL/phl_ppp_2013.tif",
+    "Raw_Data/ne_50m_admin_0_countries.zip": "https://naturalearth.s3.amazonaws.com/50m_cultural/ne_50m_admin_0_countries.zip",
+    "Background/Haiyan_MODIS.jpg": "https://assets.science.nasa.gov/content/dam/science/esd/eo/images/imagerecords/82000/82341/Haiyan_amo_2013311_lrg.jpg"
+  }
+}
+

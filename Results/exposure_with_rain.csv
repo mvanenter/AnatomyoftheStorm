@@ -1,0 +1,15 @@
+scenario,estimated_people
+wind_34_kt,25397781.82316605
+wind_50_kt,11664071.485139592
+wind_64_kt,6790098.541494469
+wind_34_kt_and_rain,17359194.864354335
+wind_50_kt_and_rain,9126400.941371854
+wind_64_kt_and_rain,5788742.03324731
+wind_34_kt_rain_unknown,0.0
+wind_50_kt_rain_unknown,0.0
+wind_64_kt_rain_unknown,0.0
+rain_threshold_any_wind_status,37046079.81847602
+rain_coverage_unknown,0.0
+any_wind_and_rain,17359194.864354335
+any_wind_or_rain,45084666.77728772
+any_wind_threshold,25397781.82316605

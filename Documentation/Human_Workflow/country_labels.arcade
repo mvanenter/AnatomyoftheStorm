@@ -1,0 +1,10 @@
+var country = $feature.ADMIN;
+return When(
+    country == "Philippines", "PHILIPPINES",
+    country == "Vietnam", "VIETNAM",
+    country == "China", "CHINA",
+    country == "Taiwan", "TAIWAN",
+    country == "Malaysia", "MALAYSIA",
+    country == "Indonesia", "INDONESIA",
+    ""
+);

@@ -1,0 +1,15 @@
+﻿numpy==2.2.6
+pandas==2.2.3
+geopandas==1.1.0
+pyogrio==0.11.0
+pyproj==3.7.1
+shapely==2.1.1
+rasterio==1.4.3
+xarray==2025.6.1
+netCDF4==1.7.2
+matplotlib==3.11.2
+pillow==13.0.0
+cdsapi==0.7.6
+requests==2.32.4
+
+numcodecs==0.16.3

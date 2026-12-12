@@ -1,0 +1,12 @@
+// ArcGIS Pro Calculate Field, Text(30). Verify actual wind field name.
+var w = $feature.wind_kt;
+return When(
+    IsEmpty(w) || w <= 0, "Unknown",
+    w < 34, "Tropical Depression",
+    w < 64, "Tropical Storm",
+    w < 83, "Category 1",
+    w < 96, "Category 2",
+    w < 113, "Category 3",
+    w < 137, "Category 4",
+    "Category 5"
+);

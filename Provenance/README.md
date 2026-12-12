@@ -1,0 +1,3 @@
+# Provenance
+
+`Original_SHA256SUMS.txt` records the supplied archive before integration. All entries matched on receipt. The original root README is saved here as `Original_README.md`; its documentation links point to the published repository paths. The original `.gitignore` is saved as `Original_gitignore.txt`. The public `outputs/GIS_Ready/ArcGIS_Project_Audit.json` has its private absolute path replaced with `Processed_Data/Haiyan.gdb`; its original checksum therefore does not match the published file. All other listed original files are unchanged. The original ZIP is retained by the author, not embedded here. See `Documentation/ARCHIVE_REVIEW.md`.

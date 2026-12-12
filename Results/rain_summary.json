@@ -1,0 +1,1 @@
+{"start_utc": "2013-11-05T00:00:00", "end_exclusive_utc": "2013-11-11T00:00:00", "domain_max_total_mm": 413.00500018522143, "domain_max_24h_mm": 343.524999438785, "granules": 288, "source": "NASA GES DISC IMERG Final public ImageServer", "complete_total_cells": 210000, "all_windows_valid_cells": 210000}

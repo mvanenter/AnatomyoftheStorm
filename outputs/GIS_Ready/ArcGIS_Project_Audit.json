@@ -1,0 +1,82 @@
+{
+  "original_saved_aprx": {
+    "startup_view": "CIMPATH=02___Best_track_and_peak_sectors/02___Best_track_and_peak_sectors.json",
+    "maps_and_layer_counts": {
+      "01 | Time-enabled best track": 5,
+      "02 | Best track and peak sectors": 6,
+      "03 | IMERG rainfall": 3,
+      "04 | ERA5 wind and pressure": 4,
+      "05 | Potential population exposure": 4,
+      "06 | Spatial wind and rainfall overlap": 2
+    },
+    "broken_sources": 0
+  },
+  "output_saved_aprx": {
+    "startup_view": "CIMPATH=02___Best_track_and_peak_sectors/02___Best_track_and_peak_sectors.json",
+    "maps_and_layer_counts": {
+      "01 | Time-enabled best track": 5,
+      "02 | Best track and peak sectors": 6,
+      "03 | IMERG rainfall": 3,
+      "04 | ERA5 wind and pressure": 4,
+      "05 | Potential population exposure": 4,
+      "06 | Spatial wind and rainfall overlap": 2
+    },
+    "broken_sources": 0
+  },
+  "saved_project_inside_ppkx": {
+    "startup_view": "CIMPATH=02___Best_track_and_peak_sectors/02___Best_track_and_peak_sectors.json",
+    "maps_and_layer_counts": {
+      "01 | Time-enabled best track": 5,
+      "02 | Best track and peak sectors": 6,
+      "03 | IMERG rainfall": 3,
+      "04 | ERA5 wind and pressure": 4,
+      "05 | Potential population exposure": 4,
+      "06 | Spatial wind and rainfall overlap": 2
+    },
+    "broken_sources": 0
+  },
+  "gdb": "Processed_Data/Haiyan.gdb",
+  "gdb_feature_counts": {
+    "track": 37,
+    "footprints": 77,
+    "countries": 20,
+    "track_path": 1,
+    "wind_unions": 3,
+    "wind_vectors": 3854,
+    "compound_hazards": 3
+  },
+  "gdb_rasters": [
+    {
+      "name": "potential_exposed_wind",
+      "wkid": 4326
+    },
+    {
+      "name": "potential_exposed_wind_or_rain",
+      "wkid": 4326
+    },
+    {
+      "name": "rain_total",
+      "wkid": 4326
+    },
+    {
+      "name": "rain_max24",
+      "wkid": 4326
+    },
+    {
+      "name": "rain_valid_windows",
+      "wkid": 4326
+    },
+    {
+      "name": "era5_speed",
+      "wkid": 4326
+    },
+    {
+      "name": "era5_msl",
+      "wkid": 4326
+    },
+    {
+      "name": "potential_exposed_wind_1km",
+      "wkid": 4326
+    }
+  ]
+}

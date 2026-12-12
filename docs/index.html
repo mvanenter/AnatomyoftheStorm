@@ -1,0 +1,33 @@
+﻿<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Anatomy of the Storm | Super Typhoon Haiyan</title>
+<link rel="stylesheet" href="leaflet.css"><link rel="stylesheet" href="style.css">
+<script defer src="leaflet.js"></script><script defer src="app.js"></script>
+<body>
+<header><div><p class="eyebrow">WESTERN NORTH PACIFIC · NOVEMBER 2013</p>
+<h1>Anatomy of the Storm</h1><p class="lede">Follow Super Typhoon Haiyan through the JTWC best track and archived wind radii.</p></div><img src="modis.jpg" alt="NASA Aqua MODIS true-colour image of Haiyan's cloud bands and eye"><small>Aqua MODIS · 7 Nov 2013, 04:25 UTC · NASA Earth Observatory</small></header>
+<main>
+<section class="explore" aria-labelledby="track-title">
+<h2 id="track-title">Storm track</h2>
+<div id="map" aria-label="Interactive map of Haiyan"></div>
+<div class="controls">
+<button id="play" type="button">Play</button>
+<label for="time">Best-track fix <output id="stamp"></output></label>
+<input id="time" type="range" value="0" min="0" max="0">
+<fieldset><legend>Reconstructed wind footprints</legend>
+<label class="cyan"><input value="34" type="checkbox" checked> 34 kt</label>
+<label class="gold"><input value="50" type="checkbox" checked> 50 kt</label>
+<label class="coral"><input value="64" type="checkbox" checked> 64 kt</label></fieldset>
+</div><p id="coverage" class="note"></p>
+</section>
+<aside>
+<section><h2>Intensity history</h2><p class="note">JTWC 1-minute winds and central pressure · UTC</p>
+<div id="charts"></div><p id="intensity"></p></section>
+<section><h2>Potential population exposure</h2><div id="exposure"></div></section>
+<section><h2>Rainfall</h2><div id="rain"></div></section>
+</aside>
+<p id="status" role="status"></p>
+</main>
+<footer><p>Wind footprints approximate archived positive quadrant radii. Missing sectors are unknown. Population estimates describe potential contact with hazards and cannot establish impacts.</p>
+<p>Sources <a href="https://www.ncei.noaa.gov/products/international-best-track-archive">NOAA IBTrACS v04r01</a> · <a href="https://science.nasa.gov/earth/earth-observatory/super-typhoon-haiyan-82341/">NASA Earth Observatory</a> · <a href="https://hub.worldpop.org/geodata/listing?id=29">WorldPop</a> · <a href="https://www.naturalearthdata.com/">Natural Earth</a></p></footer>
+</body></html>
