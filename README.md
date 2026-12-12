@@ -51,6 +51,8 @@ Population values are estimated residential exposure, not recorded impacts or ca
 
 ## Interactive storm explorer
 
+[Launch the interactive storm explorer](https://mvanenter.github.io/AnatomyoftheStorm/)
+
 The original Leaflet application is in [`docs/`](docs/). It includes the actual best-track fixes, wind radii, time slider, playback, intensity curves, rainfall overlay and exposure table. It uses local assets rather than paid map services.
 
 ```powershell
